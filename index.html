@@ -196,8 +196,8 @@
   }
 
   /* ---------- Projects ---------- */
-  /* Three projects: one balanced row of three on desktop. */
-  .project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+  /* Four projects: a clean 2×2 grid on desktop and tablet. */
+  .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
   .project{
     background:var(--surface);border:1px solid var(--line);border-radius:22px;
     overflow:hidden;display:flex;flex-direction:column;
@@ -311,12 +311,8 @@
 
   /* ---------- Responsive ---------- */
   @media (max-width:1080px){
-    /* Tablet: two cards up top, third centred at the same width below —
-       no empty half-row. */
+    /* Tablet: keep the same balanced 2×2 project grid. */
     .project-grid{grid-template-columns:1fr 1fr}
-    .project-grid .project:last-child{
-      grid-column:1 / -1;justify-self:center;width:calc(50% - 11px);
-    }
   }
   @media (max-width:920px){
     .hero-grid{grid-template-columns:1fr;gap:38px}
@@ -343,7 +339,6 @@
     nav.links a.nav-cta{margin:8px 0 0;justify-content:center}
     .skill-groups{grid-template-columns:1fr}
     .project-grid{grid-template-columns:1fr}
-    .project-grid .project:last-child{grid-column:auto;justify-self:stretch;width:auto}
     .cta-row .btn{flex:1 1 auto;justify-content:center}
     .contact-actions .btn{width:100%;justify-content:center}
     .hero-panel{padding:24px}
@@ -691,6 +686,56 @@
               <li>Exam-prep tools include an auto-generated study planner, syllabus tracker, spaced-repetition revision, weak-topic finder, class timetable alerts, analytics dashboards and gamified XP and streaks.</li>
             </ul>
             <div class="tags"><span class="tag">Flask</span><span class="tag">SQLAlchemy</span><span class="tag">SQLite</span><span class="tag">AI</span><span class="project-links"><a class="project-link demo" href="https://campusnotes-p0ix.onrender.com" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Live demo<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a class="project-link code-after" href="https://github.com/winol0212/CampusNotes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>View code<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></span></div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-visual" aria-hidden="true">
+            <svg viewBox="0 0 460 190" role="presentation">
+              <rect x="30" y="18" width="400" height="172" rx="14" fill="#132c4e"/>
+              <rect x="30" y="18" width="400" height="34" rx="14" fill="#1a3a63"/>
+              <circle cx="52" cy="35" r="5" fill="#f0b35e"/><circle cx="70" cy="35" r="5" fill="#3ec6cf"/><circle cx="88" cy="35" r="5" fill="#7aa8ec"/>
+              <rect x="252" y="25" width="154" height="20" rx="10" fill="#0e2440"/>
+              <circle cx="268" cy="35" r="5" fill="none" stroke="#8fe3e9" stroke-width="2"/>
+              <path d="m272 39 4 4" stroke="#8fe3e9" stroke-width="2" stroke-linecap="round"/>
+              <rect x="284" y="31" width="72" height="8" rx="4" fill="#5d7ea6"/>
+              <rect x="48" y="64" width="182" height="112" rx="10" fill="#1a3a63"/>
+              <circle cx="139" cy="104" r="34" fill="#0e2440"/>
+              <path d="M112 108a27 27 0 0 1 54 0z" fill="#f0b35e"/>
+              <rect x="106" y="108" width="66" height="6" rx="3" fill="#dce9f7"/>
+              <circle cx="139" cy="76" r="4" fill="#dce9f7"/>
+              <path d="M139 80v4" stroke="#dce9f7" stroke-width="3" stroke-linecap="round"/>
+              <rect x="64" y="132" width="78" height="11" rx="5.5" fill="#dce9f7"/>
+              <rect x="64" y="151" width="54" height="9" rx="4.5" fill="#5d7ea6"/>
+              <rect x="164" y="130" width="50" height="24" rx="12" fill="#3ec6cf"/>
+              <path d="m177 136 2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7z" fill="#06222a"/>
+              <text x="198" y="147" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="600" fill="#06222a">4.8</text>
+              <rect x="246" y="64" width="166" height="50" rx="10" fill="#1a3a63"/>
+              <path d="M266 80h28l-3 24h-22z" fill="none" stroke="#8fe3e9" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M273 80a7 7 0 0 1 14 0" fill="none" stroke="#8fe3e9" stroke-width="2.5" stroke-linecap="round"/>
+              <rect x="308" y="78" width="58" height="10" rx="5" fill="#dce9f7"/>
+              <rect x="308" y="95" width="40" height="8" rx="4" fill="#5d7ea6"/>
+              <rect x="366" y="82" width="32" height="20" rx="10" fill="#f0b35e"/>
+              <text x="382" y="96" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600" fill="#3a2403">-20%</text>
+              <rect x="246" y="126" width="166" height="50" rx="10" fill="#1a3a63"/>
+              <rect x="262" y="138" width="64" height="9" rx="4.5" fill="#dce9f7"/>
+              <rect x="352" y="136" width="44" height="18" rx="9" fill="#0e2440"/>
+              <text x="374" y="149" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="600" fill="#8fe3e9">30 min</text>
+              <line x1="268" y1="164" x2="390" y2="164" stroke="#2c4d78" stroke-width="4" stroke-linecap="round"/>
+              <line x1="268" y1="164" x2="349" y2="164" stroke="#3ec6cf" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="268" cy="164" r="6" fill="#3ec6cf"/><circle cx="309" cy="164" r="6" fill="#3ec6cf"/><circle cx="349" cy="164" r="6" fill="#f0b35e"/><circle cx="390" cy="164" r="6" fill="#0e2440" stroke="#5d7ea6" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <p class="project-kicker">PERSONAL PROJECT · FULL-STACK</p>
+            <h3>FoodFleet</h3>
+            <p class="tagline">Food Delivery Platform</p>
+            <ul>
+              <li>Full-stack food delivery platform with customer, restaurant-owner and admin roles — browse and search restaurants, menus with veg filter, cart, coupons and checkout.</li>
+              <li>Live order-status tracking (Placed → Preparing → On the way → Delivered), ratings, reviews and reorder.</li>
+              <li>Owner dashboard with revenue analytics charts, menu management and order handling; admin overview controls.</li>
+            </ul>
+            <div class="tags"><span class="tag">Flask</span><span class="tag">SQLAlchemy</span><span class="tag">SQLite</span><span class="tag">Chart.js</span><span class="project-links"><a class="project-link demo" href="https://foodfleet-0ere.onrender.com" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Live demo<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a class="project-link code-after" href="https://github.com/winol0212/FoodFleet" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>View code<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></span></div>
           </div>
         </article>
       </div>
