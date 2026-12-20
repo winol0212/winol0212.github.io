@@ -196,7 +196,7 @@
   }
 
   /* ---------- Projects ---------- */
-  .project-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
   .project{
     background:var(--surface);border:1px solid var(--line);border-radius:22px;
     overflow:hidden;display:flex;flex-direction:column;
@@ -292,12 +292,15 @@
   @keyframes rise{from{opacity:.35;transform:translateY(14px)}to{opacity:1;transform:none}}
 
   /* ---------- Responsive ---------- */
+  @media (max-width:1080px){
+    .project-grid{grid-template-columns:1fr 1fr}
+    .project-grid .project:last-child{grid-column:1/-1;justify-self:center;width:calc(50% - 11px)}
+  }
   @media (max-width:920px){
     .hero-grid{grid-template-columns:1fr;gap:38px}
     .about-grid{grid-template-columns:1fr;gap:32px}
     .core-grid{grid-template-columns:1fr 1fr}
     .skill-groups{grid-template-columns:1fr 1fr}
-    .project-grid{grid-template-columns:1fr}
     .cert-lang{grid-template-columns:1fr}
     .facts-grid{grid-template-columns:1fr 1fr}
     .fact:nth-child(3){border-left:none}
@@ -317,6 +320,8 @@
     nav.links a{padding:12px 14px;font-size:16px}
     nav.links a.nav-cta{margin:8px 0 0;justify-content:center}
     .skill-groups{grid-template-columns:1fr}
+    .project-grid{grid-template-columns:1fr}
+    .project-grid .project:last-child{grid-column:auto;width:auto}
     .cta-row .btn{flex:1 1 auto;justify-content:center}
     .contact-actions .btn{width:100%;justify-content:center}
     .hero-panel{padding:24px}
@@ -617,6 +622,51 @@
               <li>Client-side navigation and modular page routing with React Router, with organised layouts, sidebar navigation, forms, tables and dashboard components.</li>
             </ul>
             <div class="tags"><span class="tag">React</span><span class="tag">Material UI</span><span class="tag">Bootstrap</span><span class="tag">React Router</span><a class="project-link" href="https://github.com/winol0212/EVOFY" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>View code<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-visual" aria-hidden="true">
+            <svg viewBox="0 0 460 190" role="presentation">
+              <rect x="30" y="18" width="400" height="172" rx="14" fill="#132c4e"/>
+              <rect x="30" y="18" width="400" height="34" rx="14" fill="#1a3a63"/>
+              <circle cx="52" cy="35" r="5" fill="#f0b35e"/><circle cx="70" cy="35" r="5" fill="#3ec6cf"/><circle cx="88" cy="35" r="5" fill="#7aa8ec"/>
+              <rect x="48" y="64" width="138" height="112" rx="10" fill="#eaf2fb"/>
+              <line x1="74" y1="70" x2="74" y2="170" stroke="#c3d4e6" stroke-width="2"/>
+              <circle cx="61" cy="84" r="3.5" fill="#b9cbdf"/><circle cx="61" cy="104" r="3.5" fill="#b9cbdf"/><circle cx="61" cy="124" r="3.5" fill="#b9cbdf"/><circle cx="61" cy="144" r="3.5" fill="#b9cbdf"/><circle cx="61" cy="164" r="3.5" fill="#b9cbdf"/>
+              <rect x="86" y="78" width="60" height="11" rx="5.5" fill="#14919b"/>
+              <circle cx="162" cy="83" r="9" fill="#3ec6cf"/>
+              <path d="m158 83 3 3 5-6" fill="none" stroke="#06222a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="86" y="100" width="82" height="8" rx="4" fill="#8aa3bd"/>
+              <rect x="86" y="115" width="68" height="8" rx="4" fill="#8aa3bd"/>
+              <rect x="84" y="130" width="88" height="15" rx="4" fill="#f7d9a8"/>
+              <rect x="90" y="134.5" width="64" height="6" rx="3" fill="#b7791f"/>
+              <rect x="86" y="154" width="76" height="8" rx="4" fill="#8aa3bd"/>
+              <rect x="202" y="64" width="200" height="50" rx="10" fill="#1a3a63"/>
+              <path d="M228 74l3.5 9 9 3.5-9 3.5-3.5 9-3.5-9-9-3.5 9-3.5z" fill="#f0b35e"/>
+              <rect x="252" y="79" width="68" height="10" rx="5" fill="#dce9f7"/>
+              <rect x="252" y="96" width="46" height="8" rx="4" fill="#5d7ea6"/>
+              <rect x="340" y="78" width="46" height="22" rx="11" fill="#3ec6cf"/>
+              <text x="363" y="93" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="600" fill="#06222a">AI</text>
+              <rect x="202" y="126" width="200" height="50" rx="10" fill="#1a3a63"/>
+              <rect x="218" y="138" width="58" height="9" rx="4.5" fill="#dce9f7"/>
+              <rect x="340" y="136" width="46" height="22" rx="11" fill="#f0b35e"/>
+              <text x="363" y="151" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="600" fill="#3a2403">XP</text>
+              <circle cx="224" cy="164" r="6" fill="#3ec6cf"/><circle cx="244" cy="164" r="6" fill="#3ec6cf"/><circle cx="264" cy="164" r="6" fill="#3ec6cf"/><circle cx="284" cy="164" r="6" fill="#3ec6cf"/><circle cx="304" cy="164" r="6" fill="#f0b35e"/>
+              <rect x="322" y="160" width="64" height="8" rx="4" fill="#0e2440"/>
+              <rect x="322" y="160" width="44" height="8" rx="4" fill="#3ec6cf"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <p class="project-kicker">PERSONAL PROJECT · FULL-STACK</p>
+            <h3>Campus Notes</h3>
+            <p class="tagline">Academic Resource Management Platform</p>
+            <ul>
+              <li>Full-stack Flask platform with student, faculty and admin roles for sharing notes, assignments, announcements and question papers, with branch- and semester-aware organisation and timed note visibility.</li>
+              <li>AI Study Studio turns uploaded notes (PDF, DOCX, PPTX) into summaries, flashcards, quizzes and mock tests, with an offline engine and optional Gemini API integration.</li>
+              <li>Exam-prep tools include an auto-generated study planner, syllabus tracker, spaced-repetition revision, weak-topic finder, class timetable alerts, analytics dashboards and gamified XP and streaks.</li>
+            </ul>
+            <div class="tags"><span class="tag">Flask</span><span class="tag">SQLAlchemy</span><span class="tag">SQLite</span><span class="tag">AI</span><a class="project-link" href="https://github.com/winol0212/CampusNotes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>View code<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
           </div>
         </article>
       </div>
