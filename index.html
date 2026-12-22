@@ -207,6 +207,11 @@
   }
 
   /* ---------- Projects ---------- */
+  .section-head p.demo-note{
+    display:flex;align-items:flex-start;gap:8px;
+    margin-top:12px;font-size:14.5px;line-height:1.55;color:var(--muted);
+  }
+  .section-head p.demo-note svg{flex:none;margin-top:3px;color:var(--amber)}
   /* Five projects: a clean 2-column grid on desktop and tablet. */
   .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
   .project{
@@ -1032,6 +1037,7 @@
         <p class="eyebrow">03 · Projects</p>
         <h2>Things I&rsquo;ve built</h2>
         <p>Personal projects that combine databases, dashboards and clean interfaces.</p>
+        <p class="demo-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Live demos run on free hosting, so the first load may take up to ~30 seconds to wake up.</span></p>
       </div>
 
       <div class="filter-row reveal" role="group" aria-label="Filter projects">
