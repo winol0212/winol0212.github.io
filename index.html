@@ -207,7 +207,7 @@
   }
 
   /* ---------- Projects ---------- */
-  /* Four projects: a clean 2×2 grid on desktop and tablet. */
+  /* Five projects: a clean 2-column grid on desktop and tablet. */
   .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
   .project{
     background:var(--surface);border:1px solid var(--line);border-radius:22px;
@@ -320,7 +320,7 @@
 
   /* ---------- Responsive ---------- */
   @media (max-width:1080px){
-    /* Tablet: keep the same balanced 2×2 project grid. */
+    /* Tablet: keep the same balanced 2-column project grid. */
     .project-grid{grid-template-columns:1fr 1fr}
   }
   @media (max-width:920px){
@@ -901,7 +901,7 @@
   <div class="stats">
     <div class="wrap">
       <div class="stats-grid reveal zoom" id="statsGrid">
-        <div class="stat"><strong class="stat-num" data-count="4" data-suffix="">4</strong><span class="stat-label">Live projects deployed</span></div>
+        <div class="stat"><strong class="stat-num" data-count="5" data-suffix="">5</strong><span class="stat-label">Live projects deployed</span></div>
         <div class="stat"><strong class="stat-num" data-count="10" data-suffix="+">10+</strong><span class="stat-label">Technologies &amp; tools</span></div>
         <div class="stat"><strong class="stat-num" data-count="5" data-suffix="">5</strong><span class="stat-label">Languages spoken</span></div>
         <div class="stat"><strong class="stat-num" data-count="3" data-suffix="">3</strong><span class="stat-label">Certifications &amp; workshops</span></div>
@@ -1035,11 +1035,11 @@
       </div>
 
       <div class="filter-row reveal" role="group" aria-label="Filter projects">
-        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All projects<span class="count">4</span></button>
-        <button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false">Full-Stack<span class="count">3</span></button>
-        <button class="filter-btn" type="button" data-filter="data" aria-pressed="false">Data &amp; Analytics<span class="count">2</span></button>
+        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All projects<span class="count">5</span></button>
+        <button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false">Full-Stack<span class="count">4</span></button>
+        <button class="filter-btn" type="button" data-filter="data" aria-pressed="false">Data &amp; Analytics<span class="count">3</span></button>
         <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web<span class="count">2</span></button>
-        <span class="filter-status" id="filterStatus" role="status">Showing 4 of 4</span>
+        <span class="filter-status" id="filterStatus" role="status">Showing 5 of 5</span>
       </div>
 
       <div class="project-grid" id="projectGrid">
@@ -1208,6 +1208,50 @@
               <li>Owner analytics with top dishes, peak-hours charts and CSV sales export, plus menu/order management; admin overview controls.</li>
             </ul>
             <div class="tags"><span class="tag">Flask</span><span class="tag">SQLAlchemy</span><span class="tag">SQLite</span><span class="tag">Chart.js</span><span class="project-links"><a class="project-link demo" href="https://foodfleet-0ere.onrender.com" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Live demo<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a class="project-link code-after" href="https://github.com/winol0212/FoodFleet" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>View code<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></span></div>
+          </div>
+        </article>
+
+        <article class="project reveal" data-cat="fullstack data">
+          <div class="project-visual" aria-hidden="true">
+            <svg viewBox="0 0 460 190" role="presentation">
+              <rect x="30" y="18" width="400" height="172" rx="14" fill="#132c4e"/>
+              <rect x="30" y="18" width="400" height="34" rx="14" fill="#1a3a63"/>
+              <circle cx="52" cy="35" r="5" fill="#f0b35e"/><circle cx="70" cy="35" r="5" fill="#3ec6cf"/><circle cx="88" cy="35" r="5" fill="#7aa8ec"/>
+              <rect x="316" y="25" width="90" height="20" rx="10" fill="#0e2440"/>
+              <text x="361" y="39" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600" fill="#8fe3e9">2024–2026</text>
+              <rect x="48" y="64" width="176" height="112" rx="10" fill="#1a3a63"/>
+              <text x="64" y="86" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600" fill="#8fe3e9">REVENUE</text>
+              <text x="64" y="108" font-family="Public Sans, sans-serif" font-size="19" font-weight="700" fill="#dce9f7">₹7.87 crore</text>
+              <line x1="64" y1="164" x2="208" y2="164" stroke="#2c4d78" stroke-width="2" stroke-linecap="round"/>
+              <rect x="66" y="142" width="18" height="22" rx="3" fill="#2b5ea7"/>
+              <rect x="94" y="134" width="18" height="30" rx="3" fill="#2b5ea7"/>
+              <rect x="122" y="138" width="18" height="26" rx="3" fill="#3ec6cf"/>
+              <rect x="150" y="126" width="18" height="38" rx="3" fill="#3ec6cf"/>
+              <rect x="178" y="118" width="18" height="46" rx="3" fill="#f0b35e"/>
+              <polyline points="75,138 103,130 131,134 159,122 187,114" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+              <circle cx="187" cy="114" r="4" fill="#f0b35e" stroke="#fff" stroke-width="2"/>
+              <rect x="238" y="64" width="174" height="50" rx="10" fill="#1a3a63"/>
+              <circle cx="266" cy="89" r="14" fill="none" stroke="#0e2440" stroke-width="7"/>
+              <circle cx="266" cy="89" r="14" fill="none" stroke="#3ec6cf" stroke-width="7" stroke-dasharray="62 26" stroke-linecap="round" transform="rotate(-90 266 89)"/>
+              <text x="292" y="88" font-family="Public Sans, sans-serif" font-size="16" font-weight="700" fill="#dce9f7">14.5% margin</text>
+              <rect x="292" y="97" width="72" height="8" rx="4" fill="#5d7ea6"/>
+              <rect x="238" y="126" width="174" height="50" rx="10" fill="#1a3a63"/>
+              <rect x="254" y="138" width="44" height="22" rx="11" fill="#f0b35e"/>
+              <text x="276" y="153" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="600" fill="#3a2403">SQL</text>
+              <text x="310" y="147" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#8fe3e9">SELECT region,</text>
+              <text x="310" y="164" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#5d7ea6">SUM(profit) …</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <p class="project-kicker">PERSONAL PROJECT · DATA &amp; ANALYTICS</p>
+            <h3>RetailIQ</h3>
+            <p class="tagline">Retail Sales &amp; Profitability Analytics</p>
+            <ul>
+              <li>Executive dashboard over 11,424 retail order lines (2024–2026) — revenue ₹7.87 crore, profit ₹1.14 crore (14.5% margin), KPI cards and charts with year/region/category/segment/channel filters.</li>
+              <li>12 live SQL business queries with results, plus customer RFM segmentation (334 Champions drive 52.2% of revenue) and a discount-vs-margin insight.</li>
+              <li>6-month sales forecast, ETL data-cleaning log, CSV upload/download, dark mode and responsive design; demo data is synthetic and labelled.</li>
+            </ul>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">SQLite</span><span class="tag">SQL</span><span class="tag">Chart.js</span><span class="project-links"><a class="project-link demo" href="https://retailiq-1ujg.onrender.com" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Live demo<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a class="project-link code-after" href="https://github.com/winol0212/RetailIQ" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>View code<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></span></div>
           </div>
         </article>
       </div>
